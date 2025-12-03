@@ -1,2 +1,6 @@
-# windows11-cloudflare-rdp
-Auto installer Windows 11 in Docker with Cloudflare Tunne
+# 🚀 Windows 11 + Docker + Cloudflare Tunnel Installer
+
+Script automatic untuk menjalankan:
+- Windows 11 sebagai VM menggunakan Docker
+- Mengaktifkan RDP (port 3389)
+- Membuat akses publik via Cloudflare Tunnel
